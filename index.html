@@ -306,6 +306,239 @@
         font-size: 1.35rem;
       }
 
+      .studio-section {
+        margin: 22px 0;
+        padding: 24px;
+        border: 1px solid #ffffffb8;
+        border-radius: 22px;
+        background: #ffffffbd;
+        box-shadow: 0 12px 34px #65529b12;
+      }
+
+      .studio-heading,
+      .shop-heading {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .studio-heading h2,
+      .shop-heading h3 {
+        margin: 0;
+        font-size: 1.3rem;
+      }
+
+      .studio-heading p,
+      .shop-heading p {
+        margin: 7px 0 0;
+        color: var(--muted);
+        font-size: .9rem;
+        line-height: 1.55;
+      }
+
+      .star-balance {
+        flex: 0 0 auto;
+        padding: 10px 13px;
+        border: 1px solid #f2d783;
+        border-radius: 13px;
+        background: #fff8df;
+        color: #795b15;
+        font-weight: 900;
+        white-space: nowrap;
+      }
+
+      .studio-layout {
+        display: grid;
+        grid-template-columns: minmax(230px, .75fr) minmax(0, 1.25fr);
+        gap: 18px;
+        margin-top: 20px;
+      }
+
+      .character-card {
+        display: flex;
+        min-height: 390px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        padding: 18px;
+        border: 1px solid #e6def5;
+        border-radius: 19px;
+        background:
+          radial-gradient(ellipse at 50% 35%, #ffffff 0, #f8f2ff 52%, transparent 53%),
+          linear-gradient(160deg, #f6f0ff, #e5f5ff);
+        text-align: center;
+      }
+
+      .character-avatar {
+        width: min(100%, 270px);
+        max-height: 330px;
+        overflow: visible;
+        filter: drop-shadow(0 10px 10px #51406e24);
+      }
+
+      .character-caption {
+        margin: 4px 0 0;
+        font-weight: 900;
+      }
+
+      .character-caption span {
+        display: block;
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: .82rem;
+        font-weight: 600;
+      }
+
+      .customizer-panel {
+        display: grid;
+        align-content: start;
+        gap: 16px;
+        padding: 18px;
+        border: 1px solid #e6def5;
+        border-radius: 19px;
+        background: #fff;
+      }
+
+      .customizer-group { min-width: 0; }
+      .customizer-group h3 {
+        margin: 0 0 9px;
+        font-size: .95rem;
+      }
+
+      .style-options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+      }
+
+      .style-option,
+      .shop-filter {
+        min-height: 38px;
+        padding: 8px 11px;
+        border: 1px solid #e1dcef;
+        border-radius: 11px;
+        background: #fff;
+        color: var(--ink);
+        font-size: .82rem;
+        font-weight: 800;
+      }
+
+      .style-option[aria-pressed="true"],
+      .shop-filter[aria-pressed="true"] {
+        border-color: var(--purple);
+        background: #f0ebff;
+        color: var(--purple-dark);
+        box-shadow: inset 0 0 0 1px var(--purple);
+      }
+
+      .color-options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .color-swatch {
+        width: 34px;
+        height: 34px;
+        padding: 0;
+        border: 3px solid #fff;
+        border-radius: 50%;
+        background: var(--swatch);
+        box-shadow: 0 0 0 1px #d7d0e4;
+      }
+
+      .color-swatch[aria-pressed="true"] {
+        box-shadow: 0 0 0 3px var(--purple);
+      }
+
+      .style-option:focus-visible,
+      .shop-filter:focus-visible,
+      .color-swatch:focus-visible,
+      .shop-action:focus-visible {
+        outline: 3px solid #30294b;
+        outline-offset: 3px;
+      }
+
+      .shop-section {
+        margin-top: 20px;
+        padding-top: 20px;
+        border-top: 1px solid #ebe6f3;
+      }
+
+      .shop-filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        margin: 14px 0;
+      }
+
+      .shop-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .shop-item {
+        display: flex;
+        min-width: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px;
+        border: 1px solid #e7e1ef;
+        border-radius: 14px;
+        background: #fcfbff;
+      }
+
+      .shop-item-icon {
+        display: grid;
+        width: 42px;
+        height: 42px;
+        place-items: center;
+        border-radius: 13px;
+        background: #f0ebff;
+        font-size: 1.35rem;
+      }
+
+      .shop-item strong {
+        margin-top: 9px;
+        font-size: .83rem;
+        line-height: 1.35;
+      }
+
+      .shop-item small {
+        margin: 4px 0 10px;
+        color: var(--muted);
+        font-size: .75rem;
+      }
+
+      .shop-action {
+        width: 100%;
+        min-height: 36px;
+        margin-top: auto;
+        padding: 7px;
+        border: 1px solid #dcd3f1;
+        border-radius: 10px;
+        background: #f2edff;
+        color: var(--purple-dark);
+        font-size: .78rem;
+        font-weight: 900;
+      }
+
+      .shop-action:disabled {
+        cursor: default;
+        opacity: .7;
+      }
+
+      .shop-message {
+        min-height: 1.4em;
+        margin: 12px 0 0;
+        color: var(--purple-dark);
+        font-size: .85rem;
+        font-weight: 700;
+      }
+
       .activity-card { padding: 23px; }
       .activity-emoji {
         display: grid;
@@ -594,6 +827,10 @@
         .sun { width: 54px; height: 54px; }
         .mat { bottom: 14%; }
         .tumbler { width: min(48%, 220px); }
+        .studio-layout { grid-template-columns: 1fr; }
+        .character-card { min-height: 330px; }
+        .character-avatar { max-height: 275px; }
+        .shop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .activity-grid { grid-template-columns: 1fr; }
         .activity-card p { min-height: auto; }
         .photo-grid { grid-template-columns: 1fr; }
@@ -676,6 +913,192 @@
             <span id="progress-count">0 of 4 pose shapes photographed</span>
             <div class="progress-track" role="progressbar" aria-label="Poses photographed" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
               <div class="progress-fill" id="progress-fill"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="studio-section" aria-labelledby="studio-title">
+          <div class="studio-heading">
+            <div>
+              <p class="eyebrow">Make it yours</p>
+              <h2 id="studio-title">Character closet</h2>
+              <p>Pick a hairstyle, color, and outfit for your Tiny Tumbler.</p>
+            </div>
+            <span class="star-balance" id="star-balance" aria-label="Style stars">✨ 200</span>
+          </div>
+
+          <div class="studio-layout">
+            <div class="character-card">
+              <svg class="character-avatar" id="character-avatar" viewBox="0 0 300 400" role="img" aria-labelledby="avatar-title avatar-description" xmlns="http://www.w3.org/2000/svg">
+                <title id="avatar-title">Your customizable Tiny Tumbler</title>
+                <desc id="avatar-description">An illustrated gymnast with long wavy chestnut hair wearing a lilac practice outfit.</desc>
+                <defs>
+                  <linearGradient id="hair-shine" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="var(--hair-highlight)"/>
+                    <stop offset=".55" stop-color="var(--hair-color)"/>
+                    <stop offset="1" stop-color="var(--hair-shadow)"/>
+                  </linearGradient>
+                  <linearGradient id="top-shine" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#ffffff55"/>
+                    <stop offset=".45" stop-color="transparent"/>
+                    <stop offset="1" stop-color="#30294b1c"/>
+                  </linearGradient>
+                </defs>
+                <ellipse cx="150" cy="378" rx="72" ry="12" fill="#65529b1f"/>
+                <g id="hair-long-waves" class="avatar-hair">
+                  <path d="M105 91c-17 20-19 57-23 91l-8 39c13 10 29 8 42-1l6-130Zm90 0c17 20 19 57 23 91l8 39c-13 10-29 8-42-1l-6-130Z" fill="url(#hair-shine)"/>
+                  <path d="M101 119c-2 34-7 64-15 93m107-93c2 34 7 64 15 93" fill="none" stroke="var(--hair-highlight)" stroke-linecap="round" stroke-opacity=".72" stroke-width="4"/>
+                </g>
+                <g id="hair-twin-braids" class="avatar-hair hidden">
+                  <path d="M105 96c-18 25-16 66-13 96l-5 23c10 14 25 14 34 3l2-109Zm90 0c18 25 16 66 13 96l5 23c-10 14-25 14-34 3l-2-109Z" fill="url(#hair-shine)"/>
+                  <path d="M91 166c-12 21-8 46 2 58 11-2 22-13 28-28m88-30c12 21 8 46-2 58-11-2-22-13-28-28" fill="none" stroke="var(--hair-color)" stroke-linecap="round" stroke-width="13"/>
+                  <path d="m88 181 18 7m-17 7 19 7m90-20-18 7m17 7-19 7" fill="none" stroke="var(--hair-highlight)" stroke-linecap="round" stroke-width="3"/>
+                </g>
+                <g id="hair-high-ponytail" class="avatar-hair hidden">
+                  <path d="M185 66c42 6 54 37 39 66-8 15-24 23-38 34l-16-18c23-19 33-38 20-55Z" fill="url(#hair-shine)"/>
+                  <path d="M190 82c23 13 21 34 4 52" fill="none" stroke="var(--hair-highlight)" stroke-linecap="round" stroke-width="4"/>
+                  <path d="M101 95c-12 24-13 60-10 94l-5 34c12 9 25 8 36 0l5-121Zm98 0c12 24 13 60 10 94l5 34c-12 9-25 8-36 0l-5-121Z" fill="url(#hair-shine)"/>
+                </g>
+                <g id="hair-curly-puff" class="avatar-hair hidden">
+                  <path d="M95 109c-12-30 6-62 33-67 13-22 52-20 66 2 25 8 31 39 12 62l-8 94h-23l-1-96H126l-3 96h-23Z" fill="url(#hair-shine)"/>
+                  <g fill="var(--hair-color)">
+                    <circle cx="113" cy="62" r="15"/><circle cx="135" cy="49" r="16"/><circle cx="157" cy="47" r="16"/>
+                    <circle cx="179" cy="57" r="16"/><circle cx="194" cy="75" r="14"/><circle cx="104" cy="82" r="14"/>
+                  </g>
+                  <g fill="none" stroke="var(--hair-highlight)" stroke-linecap="round" stroke-width="3">
+                    <path d="M108 62q5-8 10-2m10-13q5-8 10-2m12 0q5-8 10-2m10 11q5-8 10-2m10 14q5-8 10-2"/>
+                  </g>
+                </g>
+                <g id="hair-soft-bob" class="avatar-hair hidden">
+                  <path d="M96 105c-8-45 17-70 54-70 41 0 61 29 54 73l11 57c-12 14-30 15-43 4l-3-60h-38l-3 60c-13 11-31 10-43-4Z" fill="url(#hair-shine)"/>
+                  <path d="M104 130c-1 20-4 38-9 53m101-53c1 20 4 38 9 53" fill="none" stroke="var(--hair-highlight)" stroke-linecap="round" stroke-opacity=".75" stroke-width="4"/>
+                </g>
+                <g id="hair-space-buns" class="avatar-hair hidden">
+                  <circle cx="107" cy="66" r="25" fill="url(#hair-shine)"/>
+                  <circle cx="193" cy="66" r="25" fill="url(#hair-shine)"/>
+                  <path d="M99 102c-12 24-13 61-10 95l-5 25c12 9 25 8 36 0l5-121Zm102 0c12 24 13 61 10 95l5 25c-12 9-25 8-36 0l-5-121Z" fill="url(#hair-shine)"/>
+                  <path d="M96 114c-1 22-3 40-7 56m115-56c1 22 3 40 7 56" fill="none" stroke="var(--hair-highlight)" stroke-linecap="round" stroke-width="4"/>
+                </g>
+
+                <path d="M104 112c-8-7-15 1-12 11 2 7 7 10 13 9m90-20c8-7 15 1 12 11-2 7-7 10-13 9" fill="var(--skin-tone)"/>
+                <ellipse cx="150" cy="105" rx="47" ry="59" fill="var(--skin-tone)"/>
+                <path d="M130 112q7-6 14 0m14 0q7-6 14 0" fill="none" stroke="#483548" stroke-linecap="round" stroke-width="3"/>
+                <ellipse cx="137" cy="119" rx="2.4" ry="3.3" fill="#30294b"/>
+                <ellipse cx="163" cy="119" rx="2.4" ry="3.3" fill="#30294b"/>
+                <path d="m149 124-3 11 5 1m-12 9q11 10 22 0" fill="none" stroke="#9d5a58" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+                <ellipse cx="127" cy="137" rx="8" ry="4" fill="#ed899b" opacity=".3"/>
+                <ellipse cx="173" cy="137" rx="8" ry="4" fill="#ed899b" opacity=".3"/>
+                <path d="M135 161v24h30v-24" fill="var(--skin-tone)"/>
+                <path d="M117 184c-13 4-21 17-26 37l-12 39c-2 7 2 13 8 14 5 1 9-2 12-8l20-42m64-40c13 4 21 17 26 37l12 39c2 7-2 13-8 14-5 1-9-2-12-8l-20-42" fill="var(--skin-tone)"/>
+                <path d="M124 254h52l8 34-28 15-32-15Z" fill="var(--skin-tone)"/>
+                <path d="M132 287h15l-4 72h-22q-5-6 0-13Zm21 0h15l12 59q5 7 0 13h-22Z" fill="var(--skin-tone)"/>
+                <path d="M123 354h23q5 8-2 14h-29q0-9 8-14Zm44 0h20q9 5 9 14h-29q-5-7 0-14Z" fill="#fff5ec"/>
+
+                <g id="bottom-leggings" class="avatar-outfit">
+                  <path d="M122 260h56l8 30-28 13-32-13Z" fill="var(--outfit-bottom)"/>
+                  <path d="M130 286h18l-5 74h-22q-5-6 0-13Zm20 0h18l14 61q5 7 0 13h-23Z" fill="var(--outfit-bottom)"/>
+                  <path d="M131 293h9m19 0h9" stroke="#fff" stroke-linecap="round" stroke-opacity=".45" stroke-width="3"/>
+                </g>
+                <g id="bottom-skirt" class="avatar-outfit hidden">
+                  <path d="M118 254h64l17 49q-48 21-98 0Z" fill="var(--outfit-bottom)"/>
+                  <path d="M122 263h56" stroke="var(--outfit-trim)" stroke-linecap="round" stroke-width="5"/>
+                  <path d="m111 298 13-32m18 40 4-43m19 41-4-42m18 34-12-31" fill="none" stroke="#fff" stroke-linecap="round" stroke-opacity=".48" stroke-width="3"/>
+                </g>
+                <g id="bottom-shorts" class="avatar-outfit hidden">
+                  <path d="M121 255h58l7 37h-31l-5-15-6 15h-31Z" fill="var(--outfit-bottom)"/>
+                  <path d="m148 276 2 15" stroke="var(--outfit-trim)" stroke-linecap="round" stroke-width="4"/>
+                </g>
+                <g id="top-shirt" class="avatar-outfit">
+                  <path d="m119 183 15-9 16 11 16-11 15 9 19 63q-50 17-100 0Z" fill="var(--outfit-top)"/>
+                  <path d="m119 183 15-9 16 11 16-11 15 9 19 63q-50 17-100 0Z" fill="url(#top-shine)"/>
+                  <path d="m134 176 16 12 16-12" fill="none" stroke="var(--outfit-trim)" stroke-linecap="round" stroke-width="4"/>
+                </g>
+                <g id="top-hoodie" class="avatar-outfit hidden">
+                  <path d="M122 183q-2-24 28-25 30 1 28 25l19 63q-47 20-94 0Z" fill="var(--outfit-top)"/>
+                  <path d="M122 183q-2-24 28-25 30 1 28 25l19 63q-47 20-94 0Z" fill="url(#top-shine)"/>
+                  <path d="M133 174q17 17 34 0m-17 8v55m-14-26h9m19 0h-9" fill="none" stroke="var(--outfit-trim)" stroke-linecap="round" stroke-width="4"/>
+                </g>
+                <g id="top-leotard" class="avatar-outfit hidden">
+                  <path d="m119 183 15-9 16 11 16-11 15 9 19 63q-50 17-100 0Z" fill="var(--outfit-top)"/>
+                  <path d="m119 183 15-9 16 11 16-11 15 9 19 63q-50 17-100 0Z" fill="url(#top-shine)"/>
+                  <path d="m134 176 16 12 16-12" fill="none" stroke="var(--outfit-trim)" stroke-linecap="round" stroke-width="4"/>
+                </g>
+                <g id="hair-fringe">
+                  <path d="M104 97c6-34 34-50 62-43 17 4 29 18 31 38-13-11-24-15-37-15-21 0-37 10-56 26Z" fill="url(#hair-shine)"/>
+                  <path d="M119 77q-9 13-11 24m29-37q-8 13-8 24m30-23q-3 11 1 20" fill="none" stroke="var(--hair-highlight)" stroke-linecap="round" stroke-opacity=".8" stroke-width="3"/>
+                </g>
+                <g id="accessory-barrette" class="avatar-accessory hidden">
+                  <path d="m187 91 8-8 8 8-8 8Zm-15 0 8-8 8 8-8 8Z" fill="#f3a5bb" stroke="#fff" stroke-width="2"/>
+                  <circle cx="189.5" cy="91" r="3" fill="#ffe38b"/>
+                </g>
+                <g id="accessory-headband" class="avatar-accessory hidden">
+                  <path d="M103 101q2-48 47-49 45 1 47 49" fill="none" stroke="#8f78dc" stroke-linecap="round" stroke-width="9"/>
+                  <path d="M105 96q3-39 45-41 42 2 45 41" fill="none" stroke="#f4a8ba" stroke-linecap="round" stroke-width="3" stroke-dasharray="7 7"/>
+                </g>
+                <g id="accessory-glasses" class="avatar-accessory hidden" fill="none" stroke="#6047ae" stroke-width="3">
+                  <circle cx="137" cy="119" r="13"/><circle cx="163" cy="119" r="13"/>
+                  <path d="M150 119h-4m-22-2-8-3m60 3 8-3" stroke-linecap="round"/>
+                </g>
+                <g id="accessory-bow" class="avatar-accessory hidden">
+                  <path d="m190 81-13-9 2 16-7 11 16-4 12 7-1-16 6-11-15 6Z" fill="#f49db4" stroke="#fff" stroke-linejoin="round" stroke-width="2"/>
+                  <circle cx="190" cy="87" r="4" fill="#ffe38b"/>
+                </g>
+              </svg>
+              <p class="character-caption">Your tumbler<span id="worn-outfit-name">Lilac practice set</span></p>
+            </div>
+
+            <div class="customizer-panel">
+              <div class="customizer-group">
+                <h3>Hairstyle</h3>
+                <div class="style-options" id="hair-style-options" aria-label="Choose a hairstyle">
+                  <button class="style-option" type="button" data-hair-style="long-waves" aria-pressed="true">Long waves</button>
+                  <button class="style-option" type="button" data-hair-style="twin-braids" aria-pressed="false">Twin braids</button>
+                  <button class="style-option" type="button" data-hair-style="high-ponytail" aria-pressed="false">High ponytail</button>
+                  <button class="style-option" type="button" data-hair-style="curly-puff" aria-pressed="false">Curly puff</button>
+                  <button class="style-option" type="button" data-hair-style="soft-bob" aria-pressed="false">Soft bob</button>
+                  <button class="style-option" type="button" data-hair-style="space-buns" aria-pressed="false">Space buns</button>
+                </div>
+              </div>
+              <div class="customizer-group">
+                <h3>Hair color</h3>
+                <div class="color-options" id="hair-color-options" aria-label="Choose a hair color">
+                  <button class="color-swatch" type="button" data-hair-color="chestnut" style="--swatch:#704533" aria-label="Chestnut" aria-pressed="true"></button>
+                  <button class="color-swatch" type="button" data-hair-color="espresso" style="--swatch:#30221f" aria-label="Espresso" aria-pressed="false"></button>
+                  <button class="color-swatch" type="button" data-hair-color="honey" style="--swatch:#c99a45" aria-label="Honey blonde" aria-pressed="false"></button>
+                  <button class="color-swatch" type="button" data-hair-color="copper" style="--swatch:#bd6245" aria-label="Copper" aria-pressed="false"></button>
+                  <button class="color-swatch" type="button" data-hair-color="midnight" style="--swatch:#48445e" aria-label="Midnight violet" aria-pressed="false"></button>
+                </div>
+              </div>
+              <div class="customizer-group">
+                <h3>Skin tone</h3>
+                <div class="color-options" id="skin-tone-options" aria-label="Choose a skin tone">
+                  <button class="color-swatch" type="button" data-skin-tone="porcelain" style="--swatch:#f2cdb4" aria-label="Porcelain" aria-pressed="false"></button>
+                  <button class="color-swatch" type="button" data-skin-tone="peach" style="--swatch:#d99b76" aria-label="Peach" aria-pressed="true"></button>
+                  <button class="color-swatch" type="button" data-skin-tone="golden" style="--swatch:#b87950" aria-label="Golden" aria-pressed="false"></button>
+                  <button class="color-swatch" type="button" data-skin-tone="cocoa" style="--swatch:#87543e" aria-label="Cocoa" aria-pressed="false"></button>
+                  <button class="color-swatch" type="button" data-skin-tone="deep" style="--swatch:#57382f" aria-label="Deep" aria-pressed="false"></button>
+                </div>
+              </div>
+              <div class="customizer-group">
+                <h3>Accessories</h3>
+                <button class="style-option" id="remove-accessory" type="button">No accessory</button>
+              </div>
+
+              <div class="shop-section" aria-labelledby="shop-title">
+                <div class="shop-heading">
+                  <div>
+                    <h3 id="shop-title">Style shop</h3>
+                    <p>Outfits and accessories for your character. Style stars are pretend points—no real money.</p>
+                  </div>
+                </div>
+                <div class="shop-filters" role="group" aria-label="Filter shop items">
+                  <button class="shop-filter" type="button" data-shop-filter="all" aria-pressed="true">Everything</button>
+                  <button class="shop-filter" type="button" data-shop-filter="outfit" aria-pressed="false">Outfits</button>
+                  <button class="shop-filter" type="button" data-shop-filter="accessory" aria-pressed="false">Accessories</button>
+                </div>
+                <div class="shop-grid" id="shop-grid"></div>
+                <p class="shop-message" id="shop-message" aria-live="polite"></p>
+              </div>
             </div>
           </div>
         </section>
@@ -788,6 +1211,11 @@
       const cameraCoachMessage = document.querySelector("#camera-coach-message");
       const askCoachButton = document.querySelector("#ask-coach");
       const photoGrid = document.querySelector("#photo-grid");
+      const characterAvatar = document.querySelector("#character-avatar");
+      const shopGrid = document.querySelector("#shop-grid");
+      const shopMessage = document.querySelector("#shop-message");
+      const starBalance = document.querySelector("#star-balance");
+      const wornOutfitName = document.querySelector("#worn-outfit-name");
       let poseCameraStream = null;
       let selectedPose = null;
       let captureCancelled = false;
@@ -840,6 +1268,188 @@
           feedback: "Great job practicing the floor shape. A real handstand is not safe to practice from a screen—ask a qualified gymnastics coach to teach it in person."
         }
       };
+
+      const hairStyles = ["long-waves", "twin-braids", "high-ponytail", "curly-puff", "soft-bob", "space-buns"];
+      const hairColors = {
+        chestnut: { base: "#704533", highlight: "#c18a61", shadow: "#39251e", name: "chestnut" },
+        espresso: { base: "#30221f", highlight: "#786052", shadow: "#171212", name: "espresso" },
+        honey: { base: "#c99a45", highlight: "#f5d889", shadow: "#885e2b", name: "honey blonde" },
+        copper: { base: "#bd6245", highlight: "#f1a06d", shadow: "#783b32", name: "copper" },
+        midnight: { base: "#48445e", highlight: "#9584c9", shadow: "#29273a", name: "midnight violet" }
+      };
+      const skinTones = {
+        porcelain: "#f2cdb4",
+        peach: "#d99b76",
+        golden: "#b87950",
+        cocoa: "#87543e",
+        deep: "#57382f"
+      };
+      const shopItems = [
+        { id: "starter-outfit", name: "Lilac practice set", category: "outfit", price: 0, icon: "💜", description: "Soft lilac top and leggings", top: "#8b72d4", trim: "#e7dfff", bottom: "#8068c5", topStyle: "shirt", bottomStyle: "leggings" },
+        { id: "cloud-skirt-set", name: "Cloud-kissed skirt", category: "outfit", price: 28, icon: "☁️", description: "Blush top and twirly skirt", top: "#ef9caf", trim: "#fff0f4", bottom: "#bd91df", topStyle: "shirt", bottomStyle: "skirt" },
+        { id: "star-hoodie-set", name: "Starlight hoodie", category: "outfit", price: 34, icon: "🌙", description: "Cozy hoodie and leggings", top: "#596ba7", trim: "#d8e6ff", bottom: "#46547f", topStyle: "hoodie", bottomStyle: "leggings" },
+        { id: "ballet-dream-set", name: "Ballet dream", category: "outfit", price: 38, icon: "🩰", description: "Rose leotard and soft skirt", top: "#e77f9d", trim: "#ffe0e9", bottom: "#edacc0", topStyle: "leotard", bottomStyle: "skirt" },
+        { id: "rainbow-short-set", name: "Rainbow play set", category: "outfit", price: 26, icon: "🌈", description: "Bright top and comfy shorts", top: "#72b7ae", trim: "#f7e28b", bottom: "#f19a87", topStyle: "shirt", bottomStyle: "shorts" },
+        { id: "daisy-barrette", name: "Daisy barrettes", category: "accessory", price: 12, icon: "🌼", description: "Little flower hair clips", accessory: "barrette" },
+        { id: "rainbow-headband", name: "Rainbow headband", category: "accessory", price: 15, icon: "🌈", description: "A colorful finishing touch", accessory: "headband" },
+        { id: "star-glasses", name: "Starry glasses", category: "accessory", price: 18, icon: "🤓", description: "Playful purple frames", accessory: "glasses" },
+        { id: "butterfly-bow", name: "Butterfly bow", category: "accessory", price: 20, icon: "🦋", description: "A bright bow for your hair", accessory: "bow" }
+      ];
+      const defaultStyleState = {
+        stars: 200,
+        owned: ["starter-outfit"],
+        outfitId: "starter-outfit",
+        accessoryId: null,
+        hairStyle: "long-waves",
+        hairColor: "chestnut",
+        skinTone: "peach"
+      };
+      const styleStorageKey = "tiny-tumblers-style";
+      const knownItemIds = new Set(shopItems.map((item) => item.id));
+      let activeShopFilter = "all";
+
+      function loadStyleState() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(styleStorageKey) || "null");
+          if (!saved || typeof saved !== "object") {
+            return { ...defaultStyleState, owned: [...defaultStyleState.owned] };
+          }
+
+          const owned = Array.isArray(saved.owned)
+            ? [...new Set(saved.owned.filter((id) => knownItemIds.has(id)))]
+            : ["starter-outfit"];
+          if (!owned.includes("starter-outfit")) owned.unshift("starter-outfit");
+
+          const outfitId = owned.includes(saved.outfitId)
+            && shopItems.some((item) => item.id === saved.outfitId && item.category === "outfit")
+            ? saved.outfitId
+            : "starter-outfit";
+          const accessoryId = owned.includes(saved.accessoryId)
+            && shopItems.some((item) => item.id === saved.accessoryId && item.category === "accessory")
+            ? saved.accessoryId
+            : null;
+
+          return {
+            stars: Number.isSafeInteger(saved.stars) && saved.stars >= 0 ? saved.stars : defaultStyleState.stars,
+            owned,
+            outfitId,
+            accessoryId,
+            hairStyle: hairStyles.includes(saved.hairStyle) ? saved.hairStyle : defaultStyleState.hairStyle,
+            hairColor: Object.hasOwn(hairColors, saved.hairColor) ? saved.hairColor : defaultStyleState.hairColor,
+            skinTone: Object.hasOwn(skinTones, saved.skinTone) ? saved.skinTone : defaultStyleState.skinTone
+          };
+        } catch (error) {
+          console.warn("Your character style couldn't be loaded.", error);
+          return { ...defaultStyleState, owned: [...defaultStyleState.owned] };
+        }
+      }
+
+      const styleState = loadStyleState();
+
+      function saveStyleState() {
+        try {
+          localStorage.setItem(styleStorageKey, JSON.stringify(styleState));
+        } catch (error) {
+          console.warn("Your character style couldn't be saved.", error);
+          shopMessage.textContent = "Your look changed for now, but couldn't be saved on this device.";
+        }
+      }
+
+      function renderShop() {
+        shopGrid.replaceChildren();
+        const visibleItems = shopItems.filter((item) => activeShopFilter === "all" || item.category === activeShopFilter);
+
+        visibleItems.forEach((item) => {
+          const card = document.createElement("article");
+          card.className = "shop-item";
+          const icon = document.createElement("span");
+          icon.className = "shop-item-icon";
+          icon.setAttribute("aria-hidden", "true");
+          icon.textContent = item.icon;
+          const name = document.createElement("strong");
+          name.textContent = item.name;
+          const description = document.createElement("small");
+          description.textContent = item.description || "A cute character accessory";
+          const action = document.createElement("button");
+          action.className = "shop-action";
+          action.type = "button";
+          const owned = styleState.owned.includes(item.id);
+          const wearing = item.category === "outfit"
+            ? styleState.outfitId === item.id
+            : styleState.accessoryId === item.id;
+          action.textContent = owned ? (wearing ? "Wearing" : "Wear") : `Buy · ✨ ${item.price}`;
+          action.disabled = owned && wearing;
+          action.setAttribute("aria-label", owned
+            ? `${wearing ? "Currently wearing" : "Wear"} ${item.name}`
+            : `Buy ${item.name} for ${item.price} style stars`);
+          action.addEventListener("click", () => selectShopItem(item));
+          card.append(icon, name, description, action);
+          shopGrid.append(card);
+        });
+      }
+
+      function selectShopItem(item) {
+        if (!styleState.owned.includes(item.id)) {
+          if (styleState.stars < item.price) {
+            shopMessage.textContent = `You need ${item.price - styleState.stars} more style stars for ${item.name}.`;
+            return;
+          }
+          styleState.stars -= item.price;
+          styleState.owned.push(item.id);
+          shopMessage.textContent = `You got ${item.name}! It's ready to wear.`;
+        } else {
+          shopMessage.textContent = `Now wearing ${item.name}.`;
+        }
+
+        if (item.category === "outfit") styleState.outfitId = item.id;
+        else styleState.accessoryId = item.id;
+        saveStyleState();
+        renderCharacter();
+      }
+
+      function renderCharacter() {
+        const outfit = shopItems.find((item) => item.id === styleState.outfitId);
+        const hair = hairColors[styleState.hairColor];
+        characterAvatar.style.setProperty("--hair-color", hair.base);
+        characterAvatar.style.setProperty("--hair-highlight", hair.highlight);
+        characterAvatar.style.setProperty("--hair-shadow", hair.shadow);
+        characterAvatar.style.setProperty("--skin-tone", skinTones[styleState.skinTone]);
+        characterAvatar.style.setProperty("--outfit-top", outfit.top);
+        characterAvatar.style.setProperty("--outfit-trim", outfit.trim);
+        characterAvatar.style.setProperty("--outfit-bottom", outfit.bottom);
+
+        document.querySelectorAll(".avatar-hair").forEach((layer) => {
+          layer.classList.toggle("hidden", layer.id !== `hair-${styleState.hairStyle}`);
+        });
+        document.querySelectorAll(".avatar-outfit").forEach((layer) => {
+          const selected = layer.id === `top-${outfit.topStyle}` || layer.id === `bottom-${outfit.bottomStyle}`;
+          layer.classList.toggle("hidden", !selected);
+        });
+        document.querySelectorAll(".avatar-accessory").forEach((layer) => {
+          layer.classList.toggle("hidden", layer.id !== `accessory-${shopItems.find((item) => item.id === styleState.accessoryId)?.accessory}`);
+        });
+
+        document.querySelectorAll("[data-hair-style]").forEach((button) => {
+          button.setAttribute("aria-pressed", String(button.dataset.hairStyle === styleState.hairStyle));
+        });
+        document.querySelectorAll("[data-hair-color]").forEach((button) => {
+          button.setAttribute("aria-pressed", String(button.dataset.hairColor === styleState.hairColor));
+        });
+        document.querySelectorAll("[data-skin-tone]").forEach((button) => {
+          button.setAttribute("aria-pressed", String(button.dataset.skinTone === styleState.skinTone));
+        });
+
+        starBalance.textContent = `✨ ${styleState.stars}`;
+        starBalance.setAttribute("aria-label", `${styleState.stars} style stars`);
+        wornOutfitName.textContent = outfit.name;
+        document.querySelector("#avatar-description").textContent =
+          `An illustrated gymnast with ${styleState.hairStyle.replaceAll("-", " ")} ${hair.name} hair wearing ${outfit.name}.`;
+        renderShop();
+      }
+
+      function renderStyleStudio() {
+        renderCharacter();
+      }
 
       function openPhotoDatabase() {
         return new Promise((resolve, reject) => {
@@ -1116,6 +1726,47 @@
         button.addEventListener("click", () => showPoseLesson(button.dataset.pose));
         button.setAttribute("aria-pressed", "false");
       });
+
+      document.querySelectorAll("[data-hair-style]").forEach((button) => {
+        button.addEventListener("click", () => {
+          styleState.hairStyle = button.dataset.hairStyle;
+          shopMessage.textContent = `${button.textContent} selected.`;
+          saveStyleState();
+          renderCharacter();
+        });
+      });
+      document.querySelectorAll("[data-hair-color]").forEach((button) => {
+        button.addEventListener("click", () => {
+          styleState.hairColor = button.dataset.hairColor;
+          shopMessage.textContent = `${hairColors[styleState.hairColor].name} hair selected.`;
+          saveStyleState();
+          renderCharacter();
+        });
+      });
+      document.querySelectorAll("[data-skin-tone]").forEach((button) => {
+        button.addEventListener("click", () => {
+          styleState.skinTone = button.dataset.skinTone;
+          shopMessage.textContent = "Skin tone updated.";
+          saveStyleState();
+          renderCharacter();
+        });
+      });
+      document.querySelector("#remove-accessory").addEventListener("click", () => {
+        styleState.accessoryId = null;
+        shopMessage.textContent = "Accessory removed.";
+        saveStyleState();
+        renderCharacter();
+      });
+      document.querySelectorAll("[data-shop-filter]").forEach((button) => {
+        button.addEventListener("click", () => {
+          activeShopFilter = button.dataset.shopFilter;
+          document.querySelectorAll("[data-shop-filter]").forEach((filter) => {
+            filter.setAttribute("aria-pressed", String(filter === button));
+          });
+          renderShop();
+        });
+      });
+      renderStyleStudio();
 
       startPoseButton.addEventListener("click", startPosePractice);
       cancelCaptureButton.addEventListener("click", () => {
