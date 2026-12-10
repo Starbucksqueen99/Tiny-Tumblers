@@ -301,6 +301,11 @@
         gap: 16px;
       }
 
+      .section-title {
+        margin: 0 0 14px;
+        font-size: 1.35rem;
+      }
+
       .activity-card { padding: 23px; }
       .activity-emoji {
         display: grid;
@@ -345,7 +350,8 @@
         color: var(--green);
       }
 
-      .tutorial-section {
+      .lesson-section,
+      .photo-section {
         margin-top: 22px;
         padding: 24px;
         border: 1px solid #ffffffb8;
@@ -354,83 +360,220 @@
         box-shadow: 0 12px 34px #65529b12;
       }
 
-      .tutorial-heading {
-        display: flex;
-        align-items: flex-end;
-        justify-content: space-between;
-        gap: 16px;
-        margin-bottom: 16px;
-      }
-
-      .tutorial-heading h2 {
+      .lesson-section h2,
+      .photo-section h2 {
         margin: 0;
         font-size: 1.25rem;
       }
 
-      .tutorial-heading p {
-        margin: 5px 0 0;
+      .lesson-copy,
+      .photo-heading p {
+        margin: 7px 0 0;
         color: var(--muted);
-        font-size: .88rem;
+        font-size: .9rem;
+        line-height: 1.55;
       }
 
-      .tutorial-grid {
+      .lesson-content {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin-top: 18px;
+        padding: 18px;
+        border-radius: 16px;
+        background: #f5f1ff;
+      }
+
+      .lesson-steps {
+        margin: 12px 0 0;
+        padding-left: 0;
+        list-style: none;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      .lesson-steps li {
+        margin-bottom: 10px;
+      }
+
+      .capture-panel {
+        display: grid;
+        grid-template-columns: minmax(0, 1.4fr) minmax(220px, .8fr);
+        gap: 16px;
+        margin-top: 18px;
+      }
+
+      .capture-view {
+        position: relative;
+        display: grid;
+        min-height: 240px;
+        overflow: hidden;
+        place-items: center;
+        border-radius: 16px;
+        background: #30294b;
+      }
+
+      .capture-view video,
+      .capture-view img {
+        display: block;
+        width: 100%;
+        max-height: 420px;
+        object-fit: contain;
+      }
+
+      .capture-countdown {
+        position: absolute;
+        display: grid;
+        width: 84px;
+        height: 84px;
+        place-items: center;
+        border: 3px solid #fff;
+        border-radius: 50%;
+        background: #30294bcc;
+        color: #fff;
+        font-size: 2.5rem;
+        font-weight: 900;
+      }
+
+      .capture-empty {
+        padding: 20px;
+        color: #e8e4f5;
+        text-align: center;
+      }
+
+      .capture-controls {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .cancel-button {
+        min-height: 44px;
+        padding: 0 15px;
+        border: 1px solid #f0b9c6;
+        border-radius: 12px;
+        background: #fff2f5;
+        color: #9c4058;
+        font-weight: 800;
+      }
+
+      .capture-status,
+      .coach-feedback {
+        margin: 0;
+        color: var(--muted);
+        font-size: .9rem;
+        line-height: 1.55;
+      }
+
+      .coach-feedback {
+        padding: 14px;
+        border-radius: 13px;
+        background: #e8f7f1;
+        color: #286d5b;
+      }
+
+      .camera-coach {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-items: center;
+        gap: 12px;
+        padding: 14px;
+        border: 1px solid #e1dcef;
+        border-radius: 16px;
+        background: #fff;
+      }
+
+      .camera-coach-avatar {
+        display: grid;
+        width: 52px;
+        height: 52px;
+        place-items: center;
+        border-radius: 17px;
+        background: #e9e1ff;
+        font-size: 1.8rem;
+      }
+
+      .camera-coach-copy {
+        margin: 4px 0 0;
+        color: var(--muted);
+        font-size: .88rem;
+        line-height: 1.5;
+      }
+
+      .camera-coach button {
+        grid-column: 2;
+        justify-self: start;
+        padding: 8px 11px;
+        border: 1px solid #e1dcef;
+        border-radius: 10px;
+        background: #f5f1ff;
+        color: var(--purple-dark);
+        font-weight: 800;
+      }
+
+      .camera-coach button:focus-visible {
+        outline: 3px solid #30294b;
+        outline-offset: 3px;
+      }
+
+      .photo-heading {
+        margin-bottom: 16px;
+      }
+
+      .photo-grid {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 12px;
       }
 
-      .tutorial-card {
-        display: flex;
-        min-height: 112px;
-        flex-direction: column;
-        justify-content: space-between;
-        padding: 15px;
+      .saved-photo {
+        overflow: hidden;
         border: 1px solid #e1dcef;
         border-radius: 16px;
         background: var(--white);
-        color: var(--ink);
-        text-decoration: none;
-        transition: transform .2s, box-shadow .2s;
       }
 
-      .tutorial-card:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 9px 22px #65529b18;
+      .saved-photo img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: contain;
+        background: #30294b;
       }
 
-      .tutorial-card:focus-visible {
-        outline: 3px solid #30294b;
-        outline-offset: 3px;
-      }
-
-      .tutorial-card-top {
+      .saved-photo-info {
         display: flex;
         align-items: center;
-        gap: 10px;
-        font-size: .92rem;
-        font-weight: 800;
-        line-height: 1.3;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 11px;
       }
 
-      .video-icon {
-        display: grid;
-        flex: 0 0 38px;
-        width: 38px;
-        height: 38px;
-        place-items: center;
-        border-radius: 12px;
-        background: #ffe7ec;
-        font-size: 1.1rem;
+      .saved-photo-info strong {
+        min-width: 0;
+        font-size: .88rem;
+        overflow-wrap: anywhere;
       }
 
-      .tutorial-card:nth-child(2) .video-icon { background: #e6efff; }
-      .tutorial-card:nth-child(3) .video-icon { background: #dff3e9; }
-
-      .watch-link {
-        margin-top: 12px;
-        color: var(--purple-dark);
-        font-size: .82rem;
+      .delete-photo {
+        flex: 0 0 auto;
+        padding: 7px 9px;
+        border: 1px solid #efc1cc;
+        border-radius: 9px;
+        background: #fff5f7;
+        color: #9c4058;
         font-weight: 800;
+      }
+
+      .empty-photos {
+        grid-column: 1 / -1;
+        margin: 0;
+        padding: 18px;
+        border: 1px dashed #cbc2df;
+        border-radius: 14px;
+        color: var(--muted);
+        text-align: center;
       }
 
       .safety-note {
@@ -453,8 +596,9 @@
         .tumbler { width: min(48%, 220px); }
         .activity-grid { grid-template-columns: 1fr; }
         .activity-card p { min-height: auto; }
-        .tutorial-grid { grid-template-columns: 1fr; }
-        .tutorial-heading { align-items: flex-start; flex-direction: column; }
+        .photo-grid { grid-template-columns: 1fr; }
+        .capture-panel { grid-template-columns: 1fr; }
+        .lesson-content { grid-template-columns: 1fr; }
         .practice-header { align-items: flex-start; }
         .progress-card { padding: 17px; }
       }
@@ -520,76 +664,99 @@
           <div>
             <p class="eyebrow"><span aria-hidden="true">✦</span> Your practice space</p>
             <h1 id="greeting">Let's get moving!</h1>
-            <p class="intro">Pick a little activity and celebrate each one you finish.</p>
+            <p class="intro">Choose a gentle beginner pose and follow the numbered text steps—no tutorial videos.</p>
           </div>
           <button class="reset-button" id="change-name" type="button">Change name</button>
         </div>
 
-        <section class="progress-card" aria-label="Practice progress">
+        <section class="progress-card" aria-label="Pose practice progress">
           <span class="progress-icon" aria-hidden="true">🌟</span>
           <div class="progress-copy">
             <strong id="progress-label">Your practice is ready!</strong>
-            <span id="progress-count">0 of 3 activities done</span>
-            <div class="progress-track" role="progressbar" aria-label="Activities completed" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0">
+            <span id="progress-count">0 of 4 pose shapes photographed</span>
+            <div class="progress-track" role="progressbar" aria-label="Poses photographed" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
               <div class="progress-fill" id="progress-fill"></div>
             </div>
           </div>
         </section>
 
+        <h2 class="section-title">Choose a pose</h2>
         <div class="activity-grid">
           <article class="activity-card">
             <span class="activity-emoji" aria-hidden="true">🌈</span>
-            <h2>Stretch &amp; warm up</h2>
-            <p>Wake up your body with gentle arm circles and easy stretches. Move slowly and only as far as feels comfy.</p>
-            <span class="activity-meta">About 3 minutes · Beginner</span>
-            <button class="activity-button" type="button" data-activity="0"><span>Mark as done</span><span aria-hidden="true">○</span></button>
+            <h2>Star pose</h2>
+            <p>Stand tall with feet comfortably apart and arms reaching out like a star. Keep your space clear.</p>
+            <span class="activity-meta">Beginner · Hold for a few seconds</span>
+            <button class="activity-button pose-button" type="button" data-pose="star"><span>Learn this pose</span><span aria-hidden="true">→</span></button>
           </article>
           <article class="activity-card">
             <span class="activity-emoji" aria-hidden="true">🦩</span>
-            <h2>Balance practice</h2>
-            <p>Stand near a wall or sturdy chair. Try balancing on one foot, then switch sides. Ask a grown-up to be nearby.</p>
-            <span class="activity-meta">About 2 minutes · Beginner</span>
-            <button class="activity-button" type="button" data-activity="1"><span>Mark as done</span><span aria-hidden="true">○</span></button>
+            <h2>Flamingo balance</h2>
+            <p>Stand beside a wall or sturdy chair, lift one foot just a little, then switch sides. A grown-up should be nearby.</p>
+            <span class="activity-meta">Beginner · Use a steady support</span>
+            <button class="activity-button pose-button" type="button" data-pose="balance"><span>Learn this pose</span><span aria-hidden="true">→</span></button>
           </article>
           <article class="activity-card">
             <span class="activity-emoji" aria-hidden="true">💪</span>
-            <h2>Strong shapes</h2>
-            <p>Practice standing tall like a pencil, then make a gentle star shape. Keep your space clear and land softly.</p>
-            <span class="activity-meta">About 2 minutes · Beginner</span>
-            <button class="activity-button" type="button" data-activity="2"><span>Mark as done</span><span aria-hidden="true">○</span></button>
+            <h2>Pencil pose</h2>
+            <p>Stand comfortably tall with arms by your sides. Lengthen gently without locking your knees or holding your breath.</p>
+            <span class="activity-meta">Beginner · Practice standing still</span>
+            <button class="activity-button pose-button" type="button" data-pose="pencil"><span>Learn this pose</span><span aria-hidden="true">→</span></button>
+          </article>
+          <article class="activity-card">
+            <span class="activity-emoji" aria-hidden="true">🤸</span>
+            <h2>Handstand floor prep</h2>
+            <p>Practice a gentle body shape lying on the floor. Handstands themselves need a qualified coach beside you.</p>
+            <span class="activity-meta">Floor shape only · No going upside down</span>
+            <button class="activity-button pose-button" type="button" data-pose="handstand"><span>Learn this pose</span><span aria-hidden="true">→</span></button>
           </article>
         </div>
-        <section class="tutorial-section" aria-labelledby="tutorial-title">
-          <div class="tutorial-heading">
+
+        <section class="lesson-section hidden" id="pose-lesson" aria-labelledby="lesson-title">
+          <h2 id="lesson-title">Step-by-step lesson</h2>
+          <p class="lesson-copy" id="lesson-description"></p>
+          <div class="lesson-content">
             <div>
-              <h2 id="tutorial-title">Video tutorials</h2>
-              <p>Watch with a grown-up and choose a slow, beginner-friendly video.</p>
+              <strong>Follow each step in order</strong>
+              <ol class="lesson-steps" id="lesson-steps"></ol>
+            </div>
+            <div class="lesson-actions">
+              <button class="primary-button" id="start-pose" type="button">I'm ready — take my photo</button>
             </div>
           </div>
-          <div class="tutorial-grid">
-            <a class="tutorial-card" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/results?search_query=kids+beginner+gymnastics+warm+up+tutorial">
-              <span class="tutorial-card-top">
-                <span class="video-icon" aria-hidden="true">▶</span>
-                <span>Stretch &amp; warm up</span>
-              </span>
-              <span class="watch-link">Find a warm-up video <span aria-hidden="true">→</span></span>
-            </a>
-            <a class="tutorial-card" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/results?search_query=kids+beginner+gymnastics+balance+tutorial">
-              <span class="tutorial-card-top">
-                <span class="video-icon" aria-hidden="true">▶</span>
-                <span>Balance practice</span>
-              </span>
-              <span class="watch-link">Find a balance video <span aria-hidden="true">→</span></span>
-            </a>
-            <a class="tutorial-card" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/results?search_query=kids+beginner+gymnastics+body+shapes+tutorial">
-              <span class="tutorial-card-top">
-                <span class="video-icon" aria-hidden="true">▶</span>
-                <span>Strong shapes</span>
-              </span>
-              <span class="watch-link">Find a shapes video <span aria-hidden="true">→</span></span>
-            </a>
+          <div class="capture-panel">
+            <div class="capture-view">
+              <video id="pose-camera" autoplay muted playsinline class="hidden"></video>
+              <img id="photo-preview" class="hidden" alt="Your new pose photo">
+              <div class="capture-empty" id="capture-empty">Your camera preview will appear here after you choose to start.</div>
+              <span class="capture-countdown hidden" id="capture-countdown" aria-live="assertive"></span>
+            </div>
+            <div class="capture-controls">
+              <p class="capture-status" id="capture-status" aria-live="polite">Your camera stays off until you press “I'm ready — take my photo.”</p>
+              <button class="cancel-button hidden" id="cancel-capture" type="button">Turn camera off</button>
+              <div class="camera-coach">
+                <span class="camera-coach-avatar" aria-hidden="true">🐯</span>
+                <div>
+                  <strong>Tumble the Tiger</strong>
+                  <p class="camera-coach-copy" id="camera-coach-message" aria-live="polite">Hi! I can cheer you on while you follow each step. I can't see or judge your pose.</p>
+                </div>
+                <button id="ask-coach" type="button">Ask Tumble</button>
+              </div>
+              <p class="coach-feedback hidden" id="coach-feedback" aria-live="polite"></p>
+            </div>
           </div>
         </section>
+
+        <section class="photo-section" aria-labelledby="my-photos-title">
+          <div class="photo-heading">
+            <h2 id="my-photos-title">My pose photos</h2>
+            <p>Photos stay in this browser on this device. The practice tips are general self-checks, not an analysis of your picture.</p>
+          </div>
+          <div class="photo-grid" id="photo-grid">
+            <p class="empty-photos">Your saved pose photos will appear here.</p>
+          </div>
+        </section>
+
         <p class="safety-note">Practice on a clear, comfortable space with a grown-up nearby. Stop if anything hurts, and save flips and other skills for a qualified gymnastics coach.</p>
       </section>
     </main>
@@ -601,19 +768,323 @@
       const nameInput = document.querySelector("#name");
       const nameHint = document.querySelector("#name-hint");
       const greeting = document.querySelector("#greeting");
-      const activityButtons = [...document.querySelectorAll(".activity-button")];
+      const poseButtons = [...document.querySelectorAll(".pose-button")];
       const progressFill = document.querySelector("#progress-fill");
       const progressBar = document.querySelector('[role="progressbar"]');
       const progressLabel = document.querySelector("#progress-label");
       const progressCount = document.querySelector("#progress-count");
-      const completed = new Set();
+      const poseLesson = document.querySelector("#pose-lesson");
+      const lessonTitle = document.querySelector("#lesson-title");
+      const lessonDescription = document.querySelector("#lesson-description");
+      const lessonSteps = document.querySelector("#lesson-steps");
+      const startPoseButton = document.querySelector("#start-pose");
+      const poseCamera = document.querySelector("#pose-camera");
+      const photoPreview = document.querySelector("#photo-preview");
+      const captureEmpty = document.querySelector("#capture-empty");
+      const captureCountdown = document.querySelector("#capture-countdown");
+      const captureStatus = document.querySelector("#capture-status");
+      const cancelCaptureButton = document.querySelector("#cancel-capture");
+      const coachFeedback = document.querySelector("#coach-feedback");
+      const cameraCoachMessage = document.querySelector("#camera-coach-message");
+      const askCoachButton = document.querySelector("#ask-coach");
+      const photoGrid = document.querySelector("#photo-grid");
+      let poseCameraStream = null;
+      let selectedPose = null;
+      let captureCancelled = false;
+      let photoPreviewUrl = null;
+      let photoUrls = [];
+
+      const poses = {
+        star: {
+          name: "Star pose",
+          description: "Ask a grown-up to help you find a clear, flat, non-slip spot on the floor. Move slowly and stop if anything hurts.",
+          steps: [
+            "Stand with your feet comfortably apart and your knees soft.",
+            "Gently stretch both arms out to your sides like the points of a star.",
+            "Hold the shape while taking one easy breath.",
+            "Lower your arms and relax."
+          ],
+          feedback: "For next time, check that your feet feel steady, your arms are gently stretched, and you can breathe comfortably."
+        },
+        balance: {
+          name: "Flamingo balance",
+          description: "Ask a grown-up to stay beside you. Use a sturdy wall or chair for support, and practice on a clear, non-slip floor.",
+          steps: [
+            "Stand next to the wall or sturdy chair and hold it with one hand.",
+            "Keep one foot on the floor and lift the other foot just a little.",
+            "Balance for a moment while holding the support and breathing normally.",
+            "Put your foot down, then try the other side. Keep one hand on the support."
+          ],
+          feedback: "For next time, keep your steady support close, lift your foot only a little, and remember to try both sides."
+        },
+        pencil: {
+          name: "Pencil pose",
+          description: "Ask a grown-up to help you find a clear, flat spot on the floor. This is a gentle standing shape—no jumping or stretching hard.",
+          steps: [
+            "Stand comfortably with your feet close together.",
+            "Let your arms rest by your sides and relax your shoulders.",
+            "Stand tall with your knees soft; don't lock them.",
+            "Take one easy breath, then relax."
+          ],
+          feedback: "For next time, keep your shoulders relaxed, knees soft, and breathing easy as you stand tall."
+        },
+        handstand: {
+          name: "Handstand floor prep",
+          description: "This lesson is only a gentle floor shape, not a handstand. Handstands are upside-down skills and must only be learned in person with a qualified gymnastics coach and a grown-up nearby. Never kick up, use a wall, or go upside down by yourself.",
+          steps: [
+            "With your grown-up, go to a clear, padded floor and lie comfortably on your back. Stay on the floor for this practice.",
+            "Reach your arms overhead, only as far as feels easy.",
+            "Make a long, relaxed body shape for one easy breath. Stop if anything feels uncomfortable.",
+            "Relax your arms and roll gently onto your side to sit up. Ask a qualified coach to teach any real handstand steps in person."
+          ],
+          feedback: "Great job practicing the floor shape. A real handstand is not safe to practice from a screen—ask a qualified gymnastics coach to teach it in person."
+        }
+      };
+
+      function openPhotoDatabase() {
+        return new Promise((resolve, reject) => {
+          const request = indexedDB.open("tiny-tumblers-videos", 2);
+          request.onupgradeneeded = () => {
+            const database = request.result;
+            if (!database.objectStoreNames.contains("photos")) {
+              database.createObjectStore("photos", { keyPath: "id" });
+            }
+          };
+          request.onsuccess = () => resolve(request.result);
+          request.onerror = () => reject(request.error);
+        });
+      }
+
+      function updatePoseProgress(photos) {
+        const completed = new Set(photos.map((photo) => photo.poseId));
+        const count = completed.size;
+        progressFill.style.width = `${count / poseButtons.length * 100}%`;
+        progressBar.setAttribute("aria-valuenow", String(count));
+        progressCount.textContent = `${count} of ${poseButtons.length} pose shapes photographed`;
+        progressLabel.textContent = count === poseButtons.length
+          ? "Amazing work — you tried every pose!"
+          : count > 0 ? "You're doing great!" : "Your practice is ready!";
+
+        poseButtons.forEach((button) => {
+          const isDone = completed.has(button.dataset.pose);
+          button.classList.toggle("done", isDone);
+          button.setAttribute("aria-pressed", String(selectedPose?.id === button.dataset.pose));
+          button.lastElementChild.textContent = isDone ? "✓" : "→";
+          button.firstElementChild.textContent = isDone ? "Practice again" : "Learn this pose";
+        });
+      }
+
+      async function renderPhotos() {
+        const database = await openPhotoDatabase();
+        const photos = await new Promise((resolve, reject) => {
+          const request = database.transaction("photos", "readonly").objectStore("photos").getAll();
+          request.onsuccess = () => resolve(request.result);
+          request.onerror = () => reject(request.error);
+        });
+        database.close();
+
+        photoUrls.forEach((url) => URL.revokeObjectURL(url));
+        photoUrls = [];
+        photoGrid.replaceChildren();
+
+        if (!photos.length) {
+          const empty = document.createElement("p");
+          empty.className = "empty-photos";
+          empty.textContent = "Your saved pose photos will appear here.";
+          photoGrid.append(empty);
+        } else {
+          photos.sort((a, b) => b.createdAt - a.createdAt).forEach((photo) => {
+            const card = document.createElement("article");
+            card.className = "saved-photo";
+
+            const image = document.createElement("img");
+            image.alt = `${photo.title} photo`;
+            image.src = URL.createObjectURL(photo.blob);
+            photoUrls.push(image.src);
+
+            const info = document.createElement("div");
+            info.className = "saved-photo-info";
+            const title = document.createElement("strong");
+            title.textContent = photo.title;
+            const deleteButton = document.createElement("button");
+            deleteButton.type = "button";
+            deleteButton.className = "delete-photo";
+            deleteButton.textContent = "Delete";
+            deleteButton.addEventListener("click", () => deletePhoto(photo.id));
+
+            info.append(title, deleteButton);
+            card.append(image, info);
+            photoGrid.append(card);
+          });
+        }
+        updatePoseProgress(photos);
+      }
+
+      async function deletePhoto(id) {
+        const database = await openPhotoDatabase();
+        await new Promise((resolve, reject) => {
+          const transaction = database.transaction("photos", "readwrite");
+          transaction.objectStore("photos").delete(id);
+          transaction.oncomplete = () => resolve();
+          transaction.onerror = () => reject(transaction.error);
+        });
+        database.close();
+        await renderPhotos();
+      }
+
+      function showPoseLesson(poseId) {
+        selectedPose = { id: poseId, ...poses[poseId] };
+        lessonTitle.textContent = `${selectedPose.name} lesson`;
+        lessonDescription.textContent = selectedPose.description;
+        lessonSteps.replaceChildren();
+        selectedPose.steps.forEach((step, index) => {
+          const item = document.createElement("li");
+          const label = document.createElement("strong");
+          label.textContent = `Step ${index + 1}: `;
+          item.append(label, step);
+          lessonSteps.append(item);
+        });
+        poseLesson.classList.remove("hidden");
+        coachFeedback.classList.add("hidden");
+        poseButtons.forEach((button) => {
+          button.setAttribute("aria-pressed", String(button.dataset.pose === poseId));
+        });
+        poseLesson.scrollIntoView({ behavior: "smooth", block: "start" });
+        startPoseButton.focus({ preventScroll: true });
+      }
+
+      function stopPoseCamera() {
+        captureCancelled = true;
+        if (poseCameraStream) {
+          poseCameraStream.getTracks().forEach((track) => track.stop());
+          poseCameraStream = null;
+        }
+        poseCamera.srcObject = null;
+        poseCamera.classList.add("hidden");
+        captureCountdown.classList.add("hidden");
+        cancelCaptureButton.classList.add("hidden");
+        captureEmpty.classList.toggle("hidden", !photoPreview.classList.contains("hidden"));
+        startPoseButton.disabled = false;
+        poseButtons.forEach((button) => { button.disabled = false; });
+      }
+
+      async function savePhoto(blob) {
+        const database = await openPhotoDatabase();
+        await new Promise((resolve, reject) => {
+          try {
+            const transaction = database.transaction("photos", "readwrite");
+            transaction.objectStore("photos").add({
+              id: crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random()}`,
+              title: selectedPose.name,
+              poseId: selectedPose.id,
+              blob,
+              createdAt: Date.now()
+            });
+            transaction.oncomplete = () => {
+              database.close();
+              resolve();
+            };
+            transaction.onerror = () => {
+              database.close();
+              reject(transaction.error);
+            };
+            transaction.onabort = () => {
+              database.close();
+              reject(transaction.error);
+            };
+          } catch (error) {
+            database.close();
+            reject(error);
+          }
+        });
+      }
+
+      async function capturePose() {
+        const canvas = document.createElement("canvas");
+        canvas.width = poseCamera.videoWidth;
+        canvas.height = poseCamera.videoHeight;
+        if (!canvas.width || !canvas.height) {
+          throw new Error("The camera preview isn't ready yet.");
+        }
+        canvas.getContext("2d").drawImage(poseCamera, 0, 0);
+        const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.9));
+        if (!blob) throw new Error("The photo couldn't be created.");
+        await savePhoto(blob);
+        if (photoPreviewUrl) URL.revokeObjectURL(photoPreviewUrl);
+        photoPreviewUrl = URL.createObjectURL(blob);
+        photoPreview.src = photoPreviewUrl;
+        photoPreview.classList.remove("hidden");
+        captureEmpty.classList.add("hidden");
+        coachFeedback.textContent = `Nice work trying ${selectedPose.name}! ${selectedPose.feedback} I can't assess your pose from this picture, so use these as gentle self-checks with a grown-up.`;
+        coachFeedback.classList.remove("hidden");
+        captureStatus.textContent = "Photo saved on this device. Your camera is now off.";
+        cameraCoachMessage.textContent = "Your photo is saved! I can't check your pose, so ask your grown-up or coach how it felt.";
+        stopPoseCamera();
+        await renderPhotos();
+      }
+
+      async function startPosePractice() {
+        if (!selectedPose) return;
+        if (!navigator.mediaDevices?.getUserMedia) {
+          captureStatus.textContent = "Camera access needs a supported browser and a secure page (HTTPS or localhost).";
+          cameraCoachMessage.textContent = "The camera isn't available here, but the written steps still work. Ask a grown-up to help.";
+          return;
+        }
+
+        startPoseButton.disabled = true;
+        poseButtons.forEach((button) => { button.disabled = true; });
+        captureStatus.textContent = "Asking for camera permission…";
+        photoPreview.classList.add("hidden");
+        captureEmpty.classList.remove("hidden");
+        coachFeedback.classList.add("hidden");
+        cameraCoachMessage.textContent = "Camera is starting. Remember, I can cheer you on but can't watch or judge your moves.";
+        captureCancelled = false;
+
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia({
+            video: { facingMode: "user" },
+            audio: false
+          });
+          if (captureCancelled) {
+            stream.getTracks().forEach((track) => track.stop());
+            return;
+          }
+          poseCameraStream = stream;
+          poseCamera.srcObject = poseCameraStream;
+          poseCamera.classList.remove("hidden");
+          captureEmpty.classList.add("hidden");
+          cancelCaptureButton.classList.remove("hidden");
+          await poseCamera.play();
+          captureStatus.textContent = "Get into position — your photo will be taken in 3 seconds.";
+          cameraCoachMessage.textContent = "Take your time and follow the steps. Your grown-up can help make sure your space is safe.";
+
+          for (let seconds = 3; seconds > 0; seconds -= 1) {
+            if (captureCancelled) return;
+            captureCountdown.textContent = String(seconds);
+            captureCountdown.classList.remove("hidden");
+            cameraCoachMessage.textContent = `Photo in ${seconds}… Get comfy and keep breathing.`;
+            await new Promise((resolve) => window.setTimeout(resolve, 1000));
+          }
+          if (!captureCancelled) {
+            captureCountdown.textContent = "📸";
+            await capturePose();
+          }
+        } catch (error) {
+          console.warn("Pose photo couldn't be captured.", error);
+          if (!captureCancelled) {
+            captureStatus.textContent = "Camera or photo capture failed. Check camera permission and try again.";
+            cameraCoachMessage.textContent = "That didn't work. Ask a grown-up to check camera permission, or keep practicing with the written steps.";
+            stopPoseCamera();
+          }
+        }
+      }
 
       function showPractice(name) {
         greeting.textContent = `Let's get moving, ${name}!`;
         welcomeScreen.classList.add("hidden");
         practiceScreen.classList.remove("hidden");
         document.title = `Let's move, ${name}! — Tiny Tumblers`;
-        activityButtons[0].focus();
+        poseButtons[0].focus();
       }
 
       nameForm.addEventListener("submit", (event) => {
@@ -635,34 +1106,30 @@
       });
 
       document.querySelector("#change-name").addEventListener("click", () => {
+        stopPoseCamera();
         practiceScreen.classList.add("hidden");
         welcomeScreen.classList.remove("hidden");
         nameInput.focus();
       });
 
-      activityButtons.forEach((button, index) => {
-        button.addEventListener("click", () => {
-          if (completed.has(index)) {
-            completed.delete(index);
-            button.classList.remove("done");
-            button.setAttribute("aria-pressed", "false");
-            button.innerHTML = '<span>Mark as done</span><span aria-hidden="true">○</span>';
-          } else {
-            completed.add(index);
-            button.classList.add("done");
-            button.setAttribute("aria-pressed", "true");
-            button.innerHTML = '<span>Nice work!</span><span aria-hidden="true">✓</span>';
-          }
-
-          const count = completed.size;
-          progressFill.style.width = `${count / activityButtons.length * 100}%`;
-          progressBar.setAttribute("aria-valuenow", String(count));
-          progressCount.textContent = `${count} of ${activityButtons.length} activities done`;
-          progressLabel.textContent = count === activityButtons.length
-            ? "Amazing work — you did it!"
-            : count > 0 ? "You're doing great!" : "Your practice is ready!";
-        });
+      poseButtons.forEach((button) => {
+        button.addEventListener("click", () => showPoseLesson(button.dataset.pose));
         button.setAttribute("aria-pressed", "false");
+      });
+
+      startPoseButton.addEventListener("click", startPosePractice);
+      cancelCaptureButton.addEventListener("click", () => {
+        stopPoseCamera();
+        captureStatus.textContent = "Camera turned off. Start again whenever you're ready.";
+        cameraCoachMessage.textContent = "Camera is off. Nice job taking a break—follow the steps at your own pace.";
+      });
+      askCoachButton.addEventListener("click", () => {
+        cameraCoachMessage.textContent = "How did that feel? I can't see your movement, but you can tell your grown-up or coach what felt easy or tricky.";
+      });
+      window.addEventListener("beforeunload", () => {
+        if (poseCameraStream) poseCameraStream.getTracks().forEach((track) => track.stop());
+        if (photoPreviewUrl) URL.revokeObjectURL(photoPreviewUrl);
+        photoUrls.forEach((url) => URL.revokeObjectURL(url));
       });
 
       try {
@@ -671,6 +1138,11 @@
       } catch (error) {
         console.warn("A saved name couldn't be loaded.", error);
       }
+
+      renderPhotos().catch((error) => {
+        console.warn("Saved pose photos couldn't be loaded.", error);
+        captureStatus.textContent = "Saved photos aren't available in this browser.";
+      });
     </script>
   </body>
 </html>
